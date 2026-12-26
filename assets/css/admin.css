@@ -1,0 +1,43 @@
+/**
+ * Malvyn Song to Screen — admin styles.
+ */
+
+.msts-settings .msts-balance-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #3858e9;
+	padding: 12px 16px;
+	margin: 16px 0 8px;
+	max-width: 720px;
+}
+
+.msts-settings .msts-balance-panel p {
+	margin: 6px 0;
+}
+
+.msts-settings .msts-rates {
+	color: #646970;
+}
+
+.msts-settings #msts-test-result {
+	margin-left: 10px;
+	font-weight: 600;
+}
+
+.msts-settings #msts-test-result.msts-test-ok {
+	color: #008a20;
+}
+
+.msts-settings #msts-test-result.msts-test-error {
+	color: #b32d2e;
+}
+
+.msts-settings .msts-privacy-note {
+	max-width: 720px;
+	color: #646970;
+	margin-top: 20px;
+}
+
+.msts-jobs-page .msts-job-error {
+	color: #b32d2e;
+}
